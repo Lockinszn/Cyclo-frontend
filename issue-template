@@ -1,0 +1,111 @@
+🎨 Cyclo Frontend Deliverables
+1. Foundation & Setup
+• [ ] Project bootstrap (React + Vite/CRA/Next.js)
+• [ ] Install dependencies (React Router, State Management, Axios/Fetch, UI library, Rich text editor)
+• [ ] Setup global theme (white & purple branding)
+• [ ] Create reusable components:
+• [ ] Button
+• [ ] Input field
+• [ ] Modal
+• [ ] Navbar
+• [ ] Footer
+• [ ] Routing setup (/signup, /login, /profile, /posts/:id, /admin)
+
+
+2. Authentication & User Flow
+• [ ] Sign-up Page
+• [ ] Form (email, password, confirm password)
+• [ ] Client-side validation (regex, password rules)
+• [ ] Connect to backend sign-up API
+• [ ] Success message (“check your email”)
+• [ ] Login Page
+• [ ] Form (email, password, remember me)
+• [ ] Connect to backend login API
+• [ ] Error handling (invalid creds)
+• [ ] Redirect to homepage after login
+• [ ] Password Reset
+• [ ] Forgot password form
+• [ ] New password form
+• [ ] Profile Page
+• [ ] Edit profile form (bio, avatar upload)
+• [ ] Save changes to backend
+
+
+3. Posts (CRUD + Rich Text)
+• [ ] Create Post Page
+• [ ] Integrate rich text editor (Tiptap/Quill/Draft.js)
+• [ ] Image upload support
+• [ ] Save draft & publish options
+• [ ] Edit Post Page
+• [ ] Load existing content into editor
+• [ ] Update and re-save post
+• [ ] Delete Post
+• [ ] Confirmation modal
+• [ ] Refresh list after deletion
+
+
+4. Browse & Discover
+• [ ] Home Feed
+• [ ] Display latest posts with preview cards
+• [ ] Pagination or infinite scroll
+• [ ] Search
+• [ ] Search bar component
+• [ ] Search results page (highlight matching text)
+• [ ] Tags & Categories
+• [ ] Display tags on posts
+• [ ] Filter posts by tag/category
+
+
+5. Comments & Interactions
+• [ ] Comments Section
+• [ ] Add new comment
+• [ ] Nested replies UI
+• [ ] Edit/delete own comment
+• [ ] Post Interactions
+• [ ] Like/Unlike button (with counter)
+• [ ] Bookmark button
+• [ ] “My Bookmarks” page
+
+
+6. Admin Dashboard (Frontend)
+• [ ] Admin Panel Layout
+• [ ] Sidebar navigation
+• [ ] Dashboard overview page
+• [ ] User Management
+• [ ] Table of users (with role, status)
+• [ ] Ban/unban user action
+• [ ] Post & Comment Moderation
+• [ ] Approve/delete posts
+• [ ] Delete/report comments
+
+
+7. Notifications & UX Enhancements
+• [ ] Notifications Dropdown
+• [ ] Bell icon in navbar
+• [ ] Show list of new comments, replies, likes
+• [ ] Toast Messages
+• [ ] Success/error notifications for actions
+• [ ] Loading & Empty States
+• [ ] Skeleton loaders
+• [ ] “No posts found” messages
+
+
+8. Responsive Design & Accessibility
+• [ ] Mobile-first layout (navbar collapse, stacked forms)
+• [ ] Test UI on tablet & desktop
+• [ ] Keyboard navigation support
+• [ ] Color contrast checks for accessibility
+
+
+9. SEO & Sharing (Frontend-side)
+• [ ] Meta tags for posts (title, description, image)
+• [ ] OpenGraph tags (Twitter/X, LinkedIn previews)
+• [ ] Social share buttons (Twitter/X, LinkedIn, Facebook)
+
+
+10. Testing (Frontend)
+• [ ] Unit tests for components (form, button, modal)
+• [ ] Integration tests (sign-up flow, post creation)
+• [ ] E2E tests (Cypress/Playwright) for key flows:
+• Sign-up → verify email → login
+• Create post → browse post → comment → like
